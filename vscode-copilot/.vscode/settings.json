@@ -1,0 +1,33 @@
+{
+  "chat.tools.global.autoApprove": false,
+  "chat.defaultConfiguration": {
+    "mode": "interactive",
+    "approvals": "manual"
+  },
+  "chat.tools.terminal.autoApprove": {
+    "git status": true,
+    "git diff": true,
+    "git log": true,
+    "npm run lint": true,
+    "npm test": true,
+    "rm": false,
+    "rmdir": false,
+    "del": false,
+    "kill": false,
+    "curl": false,
+    "wget": false,
+    "eval": false,
+    "chmod": false,
+    "chown": false,
+    "git push": false,
+    "npm install": false,
+    "npm publish": false,
+    "/^Remove-Item\\b/i": false
+  },
+  "chat.tools.edits.autoApprove": {
+    "**/.env": false,
+    "**/.env.*": false,
+    "**/.vscode/*.json": false,
+    "**/.github/workflows/**": false
+  }
+}

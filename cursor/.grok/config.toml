@@ -1,0 +1,25 @@
+[permission]
+allow = [
+  "Bash(git status)",
+  "Bash(git diff *)",
+  "Bash(git log *)",
+  "Bash(npm run lint)",
+  "Bash(npm test)",
+]
+ask = [
+  "Bash(git push *)",
+  "Bash(npm install *)",
+  "Bash(npm publish *)",
+]
+deny = [
+  "Bash(curl *)",
+  "Bash(wget *)",
+  "Bash(rm -rf *)",
+  "Bash(rm -fr *)",
+  "Bash(git push --force *)",
+  "Bash(git push -f *)",
+  "Read(**/.env)",
+  "Read(**/.env.*)",
+  "Read(**/*.pem)",
+  "Read(**/*.key)",
+]

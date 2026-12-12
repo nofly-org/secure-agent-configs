@@ -1,0 +1,26 @@
+[[rule]]
+toolName = "run_shell_command"
+commandPrefix = ["rm -rf", "rm -fr", "rm -r ", "rm -R "]
+decision = "deny"
+priority = 100
+denyMessage = "Recursive deletes are blocked. Run them yourself."
+
+[[rule]]
+toolName = "run_shell_command"
+commandRegex = '(curl|wget)\b.*\|\s*(sudo\s+)?(ba|z|da|k)?sh\b'
+decision = "deny"
+priority = 100
+denyMessage = "Piping a download into a shell is blocked."
+
+[[rule]]
+toolName = "run_shell_command"
+commandRegex = 'git push.*(--force|\s-f\b)'
+decision = "deny"
+priority = 100
+denyMessage = "Force pushes are blocked."
+
+[[rule]]
+toolName = "run_shell_command"
+commandPrefix = ["git push", "npm install", "npm publish", "curl", "wget"]
+decision = "ask_user"
+priority = 90
