@@ -2,7 +2,7 @@
 
 [![check](https://github.com/nofly-org/secure-agent-configs/actions/workflows/check.yml/badge.svg)](https://github.com/nofly-org/secure-agent-configs/actions/workflows/check.yml)
 
-Copy-paste settings that stop coding agents from running whatever they like. Our [agent config study](https://github.com/nofly-org/agent-config-study) read 67,800 agent config files from 56,000 public repos, and nearly half of the personal approval lists let the agent run any code without asking. These files do the opposite. They allow a few named commands, block the dangerous ones, pin MCP servers to exact versions, and turn off the modes that skip approval.
+Copy-paste settings that stop coding agents from running whatever they like. Our [agent config study](https://github.com/nofly-org/agent-config-study) read 67,800 files from 56,000 public repos, and nearly half of the personal approval lists let the agent run any code without asking. These files do the opposite. They allow a few named commands, block the dangerous ones, pin MCP servers to exact versions, and turn off the modes that skip approval.
 
 ## What's here
 
