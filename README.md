@@ -74,6 +74,10 @@ Cursor's docs now live at docs.grok.com, under the name Grok Build.
 
 `ci/.github/workflows/nofly.yml` runs `nofly check --strict` on every pull request, with a read-only token and actions pinned to commit SHAs (checkout v7.0.1, setup-node v7.2.0). Copy it to `.github/workflows/`. This repo runs the same check on itself.
 
+## Across a team
+
+These files cover one repo. To screen what agents do on every developer machine, `sudo nofly install-hook --managed` puts NoFly's hooks where a developer cannot remove them, and `nofly admin mdm-script --guard` adds that to a Jamf, Intune or Kandji rollout. A [NoFly org](https://www.nofly.ai/?utm_source=github&utm_medium=readme&utm_campaign=secure-agent-configs&utm_content=team) adds org policy and a dashboard on top.
+
 ## Limits
 
 - Command rules match the command text the agent writes. They are not a sandbox: a denied program can still run under another name or from inside a script. Use the agent's sandbox as well where it has one.
